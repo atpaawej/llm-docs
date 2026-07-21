@@ -1,0 +1,33 @@
+{
+  "title": "LLMs from Scratch",
+  "description": "A comprehensive first-principles journey through Large Language Models",
+  "root": true,
+  "pages": [
+    "---Getting Started---",
+    "index",
+    "01-fundamentals/information-theory",
+    "01-fundamentals/neural-networks",
+    "01-fundamentals/sequence-models",
+    "01-fundamentals/attention-mechanism",
+    "01-fundamentals/transformer-architecture",
+    "---Training---",
+    "02-training/pretraining",
+    "02-training/scaling-laws",
+    "02-training/post-training",
+    "02-training/alignment",
+    "---Advanced---",
+    "03-advanced/mixture-of-experts",
+    "03-advanced/state-space-models",
+    "---Frontier Models---",
+    "04-frontier/claude",
+    "04-frontier/gpt4",
+    "04-frontier/gemini",
+    "04-frontier/kimi-k3",
+    "04-frontier/deepseek",
+    "04-frontier/llama",
+    "---Deployment---",
+    "05-inference/quantization",
+    "05-inference/kv-caching",
+    "05-inference/speculative-decoding"
+  ]
+}
